@@ -1,4 +1,7 @@
-1. 如何用issues容纳各个人的成果？
+1. 如何善用github: issues,wiki和projects
+ * 每人把自己在会议的要点写在issues中
+ * 用projects确定自己任务的详细情况
+   * 每天必做，看project!
 
 主讲人：无味无谓
 
