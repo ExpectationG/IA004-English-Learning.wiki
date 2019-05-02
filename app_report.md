@@ -2,7 +2,7 @@
 
 列出了外语学习各阶段的基本上所有的实践策略，针对市面上流行的几款APP，对其应用的实践策略和适合阶段做出了一个分析。
 
-现在的问题主要是，语法-翻译法本来是我们要揭示的重要误区，但是duolingo成为了外语学习的一个热点。目前看，duolingo没有沿着培养外语思维的路径走，而是通过大数据，AI，和任务型教学优化了cognitive-code的速度。这方面由于时间限制，可能下次复训再展开。
+
 语法翻译法是否应该被一棒子打死的问题，在《李玉陈：英语专业忧思录》. 豆瓣. 见於 2019年4月15日. https://www.douban.com/note/321220327/.《一位大学英语教师的真实英语水平和教学体会_英语杂谈_论坛_天涯社区》. 见於 2019年4月15日. http://bbs.tianya.cn/post-english-142643-1.shtml.讨论很激烈。是博客园文章的延伸。
 
 # 外语学习实践策略清单
@@ -155,7 +155,7 @@ Vesselinov, R., & Grego, J. (2012). Duolingo effectiveness study. City Universit
 Von Ahn, L. (2013). Duolingo: learn a language for free while helping to translate the web. Proceedings of the 2013 international conference on Intelligent user interfaces, 1–2. ACM.
 
 # Changelog
- - 190502 无味无谓更改了表格中的相关内容
+ - 190502 无味无谓更改了表格中的相关内容,加入了drops,删去了简介的一些内容
  - 190415下午 无味无谓增加了参考文献，简介，和Rote learning；修改了外语实践策略清单，产品中增加了speakout
  - 190415上午 无味无谓增加了外语学习实践原理清单和学习期，修改了学习原理对比和一部分核心技术
  - 190414 无味无谓创建
