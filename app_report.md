@@ -104,7 +104,9 @@
 
  - Tandem:为不同母语的外语学习者提供平台配对学习
 # 花费对比
-- 背单词类：free
+- 百词斩，扇贝单词：free
+
+- drops:free or low price
 
 - duolingo:free
 
@@ -123,18 +125,21 @@
 
 |   | 有效性(1~5) | 使用阶段 | 花费(0~5) | 易用性(1~5) |
 | - | ------ | -- | -- | -- |
-| 背单词类 | 3 | 4th | 0 | 4 |
+| drops | 4 | 1st,2nd,3rd | 0or1 | 4 |
 | Tandem | 4 | 3rd,4th | 0 | 2 |
-| 教材speakout | 5 | 2nd,3rd | 1 | 2 |
+| 教材speakout(新视野大学英语） | 5 | 2nd,3rd | 1 | 2 |
 | 英语流利说 | 4 | 2nd,3rd | 1 | 4 |
-| 多邻国 | （3~5？） | 2nd | 0 | 5 |
+| 多邻国 | 2 | 2nd | 0 | 5 |
 | lingvist | 3 | 2nd | 0or 5 | 5 |
 | 罗塞塔石碑（Rosetta Stone) | 5 | 1st | 0or 4 | 5 |
+| 百词斩 | 3 | 2nd,3rd,4th | 0 | 5 |
+| 扇贝单词 | 1.5 | 2nd,3rd,4th | 0 | 5 |
  
 PS：
  - lingvist的免费版只能在3000词汇以内，收费5000词汇
  - 罗塞塔石碑收费，一个月30美元；有破解版
- - 多邻国的有效性需要进一步研究
+ - 多邻国，lingvist采用语法-翻译法，不推荐
+ - drops可用万能淘宝低价购入
 
 # 参考文献
 
@@ -150,7 +155,7 @@ Vesselinov, R., & Grego, J. (2012). Duolingo effectiveness study. City Universit
 Von Ahn, L. (2013). Duolingo: learn a language for free while helping to translate the web. Proceedings of the 2013 international conference on Intelligent user interfaces, 1–2. ACM.
 
 # Changelog
-
+ - 190502 无味无谓更改了表格中的相关内容
  - 190415下午 无味无谓增加了参考文献，简介，和Rote learning；修改了外语实践策略清单，产品中增加了speakout
  - 190415上午 无味无谓增加了外语学习实践原理清单和学习期，修改了学习原理对比和一部分核心技术
  - 190414 无味无谓创建
